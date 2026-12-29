@@ -1,0 +1,17 @@
+# Build artifacts
+/dist/
+*.apk
+*.ipk
+/szudrcom
+/szudrcom-go
+
+# Local configs & logs (prevent leaking credentials)
+Config.yaml
+Config.yml
+Config.json
+*.log
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/

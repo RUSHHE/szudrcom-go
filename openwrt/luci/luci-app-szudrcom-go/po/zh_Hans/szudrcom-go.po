@@ -1,0 +1,190 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Project-Id-Version: luci-app-szudrcom-go\n"
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "SZU Dr.COM"
+msgstr "深大校园网 (Dr.COM)"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Log"
+msgstr "日志"
+
+msgid "Grant access to SZU Dr.COM configuration"
+msgstr "授予访问深大校园网 (Dr.COM) 配置的权限"
+
+msgid "RUNNING"
+msgstr "运行中"
+
+msgid "NOT RUNNING"
+msgstr "未运行"
+
+msgid "Online"
+msgstr "已在线"
+
+msgid "Offline"
+msgstr "未在线"
+
+msgid "Account"
+msgstr "账号"
+
+msgid "Last check"
+msgstr "上次检测"
+
+msgid "Last error"
+msgstr "最近错误"
+
+msgid "SZU dormitory Dr.COM auto login tool."
+msgstr "深大宿舍区 Dr.COM 自动登录工具。"
+
+msgid "Collecting data..."
+msgstr "正在收集数据中..."
+
+msgid "Basic Settings"
+msgstr "基本设置"
+
+msgid "General"
+msgstr "常规设置"
+
+msgid "Advanced"
+msgstr "高级设置"
+
+msgid "Enable"
+msgstr "启用"
+
+msgid "Username"
+msgstr "用户名"
+
+msgid "Campus card number."
+msgstr "校园卡号。"
+
+msgid "Password"
+msgstr "密码"
+
+msgid "Portal address"
+msgstr "认证服务器地址"
+
+msgid "Login port"
+msgstr "登录端口"
+
+msgid "IP detection mode"
+msgstr "IP 获取方式"
+
+msgid "Method to obtain campus IP. Auto is recommended."
+msgstr "获取本机校园网 IP 的方式，推荐使用自动模式。"
+
+msgid "Auto (Recommended)"
+msgstr "自动（推荐）"
+
+msgid "SZU Speedtest Page"
+msgstr "深大测速页"
+
+msgid "Dr.COM Status API"
+msgstr "Dr.COM 状态接口"
+
+msgid "Dr.COM Portal Page"
+msgstr "Dr.COM 认证页面"
+
+msgid "Bound Interface"
+msgstr "绑定网卡"
+
+msgid "Manual IP"
+msgstr "手动指定 IP"
+
+msgid "Check interval"
+msgstr "检查间隔"
+
+msgid "Online check interval in seconds."
+msgstr "在线状态检查间隔（秒）。"
+
+msgid "Force periodic login"
+msgstr "强制重复登录"
+
+msgid "Send login request every interval even if already online."
+msgstr "即使当前已在线，仍在每个检查周期发送登录请求。"
+
+msgid "Debug mode"
+msgstr "调试模式"
+
+msgid "Output detailed debug information in log."
+msgstr "在日志中输出详细调试信息。"
+
+msgid "Account prefix"
+msgstr "账号前缀"
+
+msgid "Prefix prepended to username, default \",0,\"."
+msgstr "附加在账号前的前缀，默认 \",0,\"。"
+
+msgid "ISP suffix"
+msgstr "运营商后缀"
+
+msgid "Optional @suffix appended to username; leave empty normally."
+msgstr "可选，以 @后缀 拼接在用户名后，一般留空。"
+
+msgid "Speedtest URL"
+msgstr "测速页地址"
+
+msgid "SZU page used to detect client IP."
+msgstr "用于获取本机 IP 的深大测速页地址。"
+
+msgid "Client MAC"
+msgstr "客户端 MAC"
+
+msgid "Timeout"
+msgstr "超时时间"
+
+msgid "HTTP request timeout in seconds."
+msgstr "请求超时时间（秒）。"
+
+msgid "Enable backoff retry"
+msgstr "启用退避重试"
+
+msgid "Retry with exponential backoff when login fails."
+msgstr "登录失败时按指数退避间隔重试。"
+
+msgid "Bind interface (regex)"
+msgstr "绑定网卡（正则）"
+
+msgid "Interface name or regex (e.g. \"wan\"). Leave empty for default routing."
+msgstr "网卡名或正则（如 \"wan\"），留空使用默认路由。"
+
+msgid "Multi-interface interval"
+msgstr "多网卡切换间隔"
+
+msgid "Delay in seconds between interfaces."
+msgstr "多网卡切换等待时间（秒）。"
+
+msgid "Custom DNS server"
+msgstr "自定义 DNS 服务器"
+
+msgid "Leave empty to use system DNS."
+msgstr "留空则使用系统默认 DNS。"
+
+msgid "Enable HTTPS"
+msgstr "启用 HTTPS"
+
+msgid "Use HTTPS for portal requests."
+msgstr "使用 HTTPS 访问认证服务器。"
+
+msgid "Skip certificate check"
+msgstr "跳过证书校验"
+
+msgid "Loading..."
+msgstr "加载中..."
+
+msgid "Log is clean."
+msgstr "日志为空。"
+
+msgid "Log file does not exist."
+msgstr "日志文件不存在。"
+
+msgid "Unknown error: %s"
+msgstr "未知错误：%s"
+
+msgid "Refresh every %s seconds."
+msgstr "每 %s 秒刷新。"

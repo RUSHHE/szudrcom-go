@@ -1,0 +1,29 @@
+{
+	"admin/services/szudrcom-go": {
+		"title": "SZU Dr.COM",
+		"order": 15,
+		"action": {
+			"type": "firstchild"
+		},
+		"depends": {
+			"acl": [ "luci-app-szudrcom-go" ],
+			"uci": { "szudrcom-go": true }
+		}
+	},
+	"admin/services/szudrcom-go/config": {
+		"title": "Settings",
+		"order": 10,
+		"action": {
+			"type": "view",
+			"path": "szudrcom-go/config"
+		}
+	},
+	"admin/services/szudrcom-go/log": {
+		"title": "Log",
+		"order": 20,
+		"action": {
+			"type": "view",
+			"path": "szudrcom-go/log"
+		}
+	}
+}

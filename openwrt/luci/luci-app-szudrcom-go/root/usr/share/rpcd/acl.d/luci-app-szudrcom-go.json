@@ -1,0 +1,18 @@
+{
+	"luci-app-szudrcom-go": {
+		"description": "Grant access to SZU Dr.COM configuration",
+		"read": {
+			"file": {
+				"/var/run/szudrcom-go/szudrcom-go.log": [ "read" ],
+				"/var/run/szudrcom-go/status.json": [ "read" ]
+			},
+			"ubus": {
+				"service": [ "list" ]
+			},
+			"uci": [ "szudrcom-go" ]
+		},
+		"write": {
+			"uci": [ "szudrcom-go" ]
+		}
+	}
+}
